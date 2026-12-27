@@ -1,11 +1,11 @@
 {
- "publishedAt": "2026-12-26T15:42:53.301Z",
- "runId": 5,
- "trainedAt": "2026-12-26T15:42:48.781Z",
- "floorDay": "2026-12-26",
- "floorEth": 0.03021158,
+ "publishedAt": "2026-12-27T16:12:15.723Z",
+ "runId": 6,
+ "trainedAt": "2026-12-27T16:12:11.490Z",
+ "floorDay": "2026-12-27",
+ "floorEth": 0.031117927,
  "nftxBidEth": 0.03394922909554915,
- "nftxUsedEth": 0.03021158,
+ "nftxUsedEth": 0.031117927,
  "capEth": "1.0",
  "payoutBps": 8500,
  "policy": {
